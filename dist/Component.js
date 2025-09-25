@@ -1,0 +1,1 @@
+sap.ui.define(["sap/ui/core/UIComponent","sap/ui/Device","clerk_new/zfleet_clerk_new/model/models"],function(e,t,i){"use strict";return e.extend("clerk_new.zfleet_clerk_new.Component",{metadata:{manifest:"json"},init:function(){e.prototype.init.apply(this,arguments);this.getRouter().initialize();this.setModel(i.createDeviceModel(),"device")}})});

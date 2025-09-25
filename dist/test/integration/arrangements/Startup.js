@@ -1,0 +1,1 @@
+sap.ui.define(["sap/ui/test/Opa5"],function(e){"use strict";return e.extend("clerk_new.zfleet_clerk_new.test.integration.arrangements.Startup",{iStartMyApp:function(e){var t=e||{};t.delay=t.delay||50;this.iStartMyUIComponent({componentConfig:{name:"clerk_new.zfleet_clerk_new",async:true},hash:t.hash,autoWait:t.autoWait})}})});
